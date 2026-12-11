@@ -2,7 +2,6 @@
 
 <html lang="en">
 <head>
-<base href="https://ananyabal.github.io/"/>
 <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
 <title>Ananya Bal</title>
 <meta content="Ananya Bal" name="author"/>
@@ -346,7 +345,7 @@ td[style*="list-style-type:square"] li {
 <p class="name" style="text-align: center; font-size:xx-large;">
                   Ananya Bal
                 </p>
-<p style="font-size: large; text-align: justify;">I am pursuing my PhD in Robotics at the Robotics Institute, <a href="https://www.cmu.edu/" style="font-size: large;">Carnegie Mellon University</a>. I am advised by <a href="https://www.laszlojeni.com/" style="font-size: large;">Dr. Laszlo Jeni</a> and am currently exploring World Models, Dexterous Manipulation and Hand-Object Interaction. Most recently, I interned at Apple with VCV and MLR where I explored representation learning for deterministic latent world models.</p>
+<p style="font-size: large; text-align: justify;">I am pursuing my PhD in Robotics at the Robotics Institute, <a href="https://www.cmu.edu/" style="font-size: large;">Carnegie Mellon University</a>. I am advised by <a href="https://www.laszlojeni.com/" style="font-size: large;">Dr. Laszlo Jeni</a> and am currently exploring World Models, Dexterous Manipulation and Hand-Object Interaction. Most recently, I interned at Apple with VCV and MLR where I explored latent action world models for dexterous manipulation from egocentric heterogeneous video data.</p>
 <p style="font-size: large; text-align: justify;">Previously, during my master's at RI, I was advised by <a href="https://www.cs.cmu.edu/~./choset/" style="font-size: large;">Dr. Howie Choset</a> and <a href="https://www.ri.cmu.edu/ri-faculty/john-galeotti/" style="font-size: large;">Dr. John Galeotti</a> and worked on implicit neural representations for medical ultrasound and their applications to segmentation, 3D reconstruction and modeling deformation in soft tissue. I am majorly interested in computer vision and robot learning. Before joining CMU, I completed my undergrad in CS from Vellore Institute of Technology where I focused on core ML and NLP projects. I have experience with building recommendation systems, ensemble classifiers, feature-based medical image diagnosis systems, and named-entity recognition models.</p>
 <p style="text-align:center">
 <a href="mailto:abal@andrew.cmu.edu" style="font-size: large;">Email</a>  / 
@@ -378,7 +377,9 @@ td[style*="list-style-type:square"] li {
 <p>
 <ul>
 <!-- <li>Dec 2023: Presented my MSR Thesis Talk on 'Neural Implicit Representations for Medical Ultrasound Volumes and 3D Anatomy-specific Reconstructions' (<a href="https://cmu.zoom.us/rec/share/I0sAtJUwshefDgruYBrt4Hdq3r7e9F6FlYYs4gq3G9EgYVcns1YtBDdO6NIG4Uls._e1PBGQn6qTPiPkW" View Recording</a> Password = 7cc?LX!B ). </a></li> -->
-<li>Upcoming: I will be interning this summer at Apple Inc, woring on World Models for Robotics.</li>
+<li><a href="https://jiiiisoo.github.io/Pri4R/">Pri4R</a> was accepted at CoRL 2026, <a href="https://recan-gs.github.io/">Recan-GS</a> was accepted at WACV 2027.</li>
+<li>Our team was ranked 5th on the Track 3 leaderboard for the NVIDIA Video2Data Challenge at CoRL 2026.</li>
+<li>Interned at Apple Inc in summer 2026, working on World Models for Robotics.</li>
 <li>Mar 2024: Accepted CMU's offer for the Robotics PhD program. (I'm going to be a doctor!)
                   <li>Dec 2023: Presented my MSR Thesis Talk on  <a href="https://drive.google.com/file/d/1TcHMTQai2XM32Okoj3vnhIGU5Gg_Gcoc/view?usp=drive_link"> Neural Implicit Representations for Medical Ultrasound Volumes and 3D Anatomy-specific Reconstructions</a>.</li>
 <!-- <li>Oct 2023: Presented paper on <a href="https://drive.google.com/file/d/1wi-rQf8pw8ItL9HGYv4lOA1Vcknu87Bt/view?usp=drive_link">Automated Void Detection</a> at IROS. </li>
@@ -400,25 +401,44 @@ td[style*="list-style-type:square"] li {
 <tr class="project-card-row preview-card-1">
 <td style="padding:1px;width:25%;vertical-align:middle">
 <div class="project-thumb">
-<img alt="Cross-embodiment action transfer across three embodiments" src="images/egodex-fourier_robocasa_pair1_stagger_3panel.gif"/>
+<img alt="Cross-embodiment action transfer with wrist tracks: EgoDex human actions rolled out on ActionNet, T-REX and RoboCasa" src="images/wm_action_transfer.gif"/>
 </div>
 </td>
 <td style="padding:20px;width:75%;vertical-align:middle">
-<span class="papertitle">Cross-Embodiment Learning in World Models for Dexterous Manipulation</span>
+<span class="papertitle">Cross-Embodied Latent Action World Model for Dexterous Manipulation</span>
 <br/>
-<strong><u>Ananya Bal</u></strong>
+<strong><u>Ananya Bal</u></strong>, Laszlo Jeni, Nishad Singhi, Joerg Liebelt, Josh Susskind, Vimal Thilak, Arnab Mondal
 <br/>
 <p></p>
 <p>
-                    Learning transferable action representations across human and robotic embodiments
-                    in world models for dexterous manipulation.
+                    A latent-action world model that learns dexterous interaction dynamics from egocentric human and robot videos. The latent actions facilitate embodiment-agnostic dynamics learning and enable transfer across embodiments in future rollouts. The proposed architecture keeps latent actions from encoding scene appearance and predicts 2D hand tracks to preserve fine-grained hand motion. It improves goal-based planning success by 12% on RoboCasa and data-starved imitation policy success by 8.9% on ManiSkill.
+                  </p>
+</td>
+</tr>
+<!-- NVIDIA Video2Data Challenge -->
+<tr class="project-card-row preview-card-video2data">
+<td style="padding:1px;width:25%;vertical-align:middle">
+<div class="project-thumb">
+<video autoplay="" loop="" muted="" playsinline="" aria-label="Egocentric video, its 4D reconstruction, and the trained policy in simulation" style="width:100%;max-height:210px;object-fit:contain">
+<source src="images/egocube.mp4" type="video/mp4"/>
+</video>
+</div>
+</td>
+<td style="padding:20px;width:75%;vertical-align:middle">
+<span class="papertitle">NVIDIA Video2Data Challenge: Egocentric hand-object interaction videos into simulation-ready scenes</span>
+<br/>
+5th Rank on Track 3
+<br/>
+<p></p>
+<p>
+                    We reconstruct each object from multiple views across all of its videos, keeping the mesh that best agrees with stereo depth. Agents rebuild object meshes with named primitive parts and refine them against masks and depth, recovering fine details like motion-capture markers. We then use those markers to improve object tracking, and use agents to repair the simulator's collision shapes.
                   </p>
 </td>
 </tr>
 <tr class="project-card-row preview-card-2" onmouseout="unerf1_stop()" onmouseover="unerf1_start()">
 <td style="padding:1px;width:25%;vertical-align:middle">
 <div class="project-thumb">
-<img class="pri4r-img" src="images/mayavi.gif" width="165"/>
+<img alt="Text prompt to MAD-HOI generated hand-object motion, retargeted to a humanoid robot" class="pri4r-img" src="images/arctic_to_mayavi_vertical.gif" width="165"/>
 </div>
 <script type="text/javascript">
                   function unerf1_start() {
@@ -434,10 +454,10 @@ td[style*="list-style-type:square"] li {
 <td style="padding:20px;width:75%;vertical-align:middle">
 <span class="papertitle">Embodiment-Aware Generation of Hand-Object Interactions</span>
 <br/>
-<strong>Chaitanya Chawla*, <u>Ananya Bal*</u></strong>, Kartik Sharma, Laszlo A. Jeni, Guanya Shi
+Chaitanya Chawla*, Kartik Sharma*, <strong><u>Ananya Bal</u></strong>, Laszlo A. Jeni, Guanya Shi
                
                 <br/>
-<a href="https://drive.google.com/file/d/1JNRmLJgIlWP4iV0RKCZqu9J4OXBuXPWA/view?usp=drive_link">Preprint</a> | <a href="https://drive.google.com/file/d/1DI45MzGOaElfDh_Q7C-Q4UPmDq3UwM_T/view?usp=drive_link">Video</a>
+<a href="https://drive.google.com/file/d/1JNRmLJgIlWP4iV0RKCZqu9J4OXBuXPWA/view?usp=drive_link">Preprint</a> | <a href="https://embodyhoi.github.io/">Website</a> |<a href="https://drive.google.com/file/d/1DI45MzGOaElfDh_Q7C-Q4UPmDq3UwM_T/view?usp=drive_link">Video</a>
 <br/>
 <p></p>
 <p>
